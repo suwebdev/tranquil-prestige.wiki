@@ -1,5 +1,4 @@
-**Requirement Set Name:**
-User Profiles for Poetry/Image Archiving Website
+**Requirement Set Name:** User Profiles for Poetry/Image Archiving Website
 
 **Description:**
 For users to be able to access the poetry and image archive they will have to create a profile, which conforms to our security requirements. 
