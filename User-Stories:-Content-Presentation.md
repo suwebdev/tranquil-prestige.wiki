@@ -1,4 +1,4 @@
-User Stories:
+**User Stories**:
 
 1.	As a user, I want to be able see the most favorited poetry featured on the homepage, so I have quick access to some of the best poetry.
 
@@ -8,9 +8,9 @@ User Stories:
 
 4.	As a user, I want to be able to publish a poem from the homepage, so I don’t have to navigate through the website and so its easily accessible to users.
 
-Estimated Size: Medium-Large
+**Estimated Size**: Medium-Large
 
-Acceptance Criteria:
+**Acceptance Criteria**:
 
 •	A main portion of the homepage will be dedicated to showing top poetry from the website. Links/buttons will be provided to toggle back and forth from top rated poetry and recently published poetry.
 
