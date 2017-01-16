@@ -1,4 +1,5 @@
 **Story:** 
+- As a user, I would like to have the ability to create or sign into my account and access my profile, so that I can use the website as new user or as a returning user.  
 
 - As a user using my profile, I want to be able to save other user friend’s profiles, so that I can keep up to date with content they are interested in, saving or find.
 
@@ -9,6 +10,8 @@
 **Estimated Size:** Small-Medium
 
 **Acceptance Criteria:**
+- User will have the ability to create a new profile by inputing appropriate required data and have that validated by email so they can then access and update their new profile. 
+- Returning users should be able to sign in with username and password and update/navigate their profile.
 
 - User will have a database of saved friend’s profiles and a feed with their friend’s saved content. This may overlap with navigation in some ways. 
 
