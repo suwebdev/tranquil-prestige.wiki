@@ -1,10 +1,10 @@
 **Story:** 
 
-As a user using my profile, I want to be able to save other user friend’s profiles, so that I can keep up to date with content they are interested in, saving or find.
+- As a user using my profile, I want to be able to save other user friend’s profiles, so that I can keep up to date with content they are interested in, saving or find.
 
-As a user using my profile, I want to have security measures that keep my personal information safe, so that I can always access my profile and no one else can access it and make changes. 
+- As a user using my profile, I want to have security measures that keep my personal information safe, so that I can always access my profile and no one else can access it and make changes. 
 
-As a user using my profile, I want to be able to locate my saved images and poetry as well as delete any I no longer want saved easily, so that I can look at content I want to still be saved on my profile.
+- As a user using my profile, I want to be able to locate my saved images and poetry as well as delete any I no longer want saved easily, so that I can look at content I want to still be saved on my profile.
 
 **Estimated Size:** Small-Medium
 
