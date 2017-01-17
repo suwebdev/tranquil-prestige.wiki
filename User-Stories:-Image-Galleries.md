@@ -1,7 +1,8 @@
 **Story:** 
 * As a user, I want to be able to access the image archive from the main page, so that I can search for an appropriate image.
 * As a user, I want to be able to have various search capabilities to find images easier.
-* As a user, I want to be able to save images and remove those if I no longer want them saved to view again at a later time.
+* As a user, I want to be able to save images in my profile/account to view again at a later time.
+* As a user, I want to be able to remove images that I have saved previously if I no longer want to view them in my profile.
 
 **Estimated Size:** Small
 
