@@ -1,6 +1,6 @@
 **User Story**:
 
-1.	As a user, I want to be able see the most favorited poetry featured on the homepage, so I have quick access to some of the best poetry.
+1)	As a user, I want to be able see the most favorited poetry featured on the homepage, so I have quick access to some of the best poetry.
 
 **Acceptance Criteria**:
 
@@ -8,10 +8,11 @@
 
 **Estimated Size**:??
 
+<br>
 
 **User Story**:
 
-2.	As a user, I want to be able to filter the content displayed, so I can view the specific type of content I am looking for.
+2)	As a user, I want to be able to filter the content displayed, so I can view the specific type of content I am looking for.
 
 **Acceptance Criteria**:
 
@@ -19,10 +20,11 @@
 
 **Estimated Size**:??
 
+<br>
 
 **User Story**:
 
-3.	As a user, I want to see popular poet’s profiles featured on the homepage, so I have quicker access to their profiles and their work.
+3)	As a user, I want to see popular poet’s profiles featured on the homepage, so I have quicker access to their profiles and their work.
 
 **Acceptance Criteria**:
 
@@ -30,10 +32,11 @@
 
 **Estimated Size**:??
 
+<br>
 
 **User Story**:
 
-4.	As a user, I want to be able to publish a poem from the homepage, so I don’t have to navigate through the website and so its easily accessible to users.
+4)	As a user, I want to be able to publish a poem from the homepage, so I don’t have to navigate through the website and so its easily accessible to users.
 
 **Acceptance Criteria**:
 
