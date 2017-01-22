@@ -6,4 +6,4 @@ Acceptance Criteria:
 
 • Another main portion of the homepage will be dedicated to showing popular poets profiles. The top 5-10 poets will be displayed with links to their profiles and links view more poets that are not featured on the homepage.
 
-Estimated Size: small-medium(kyle)
+Estimated Size: small-medium(kyle), Medium(Halsey)
