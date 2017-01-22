@@ -1,6 +1,6 @@
 **Story:** As a user with eye glasses, I want to be able to differentiate between the background and text on the screen, so I can easily read the poems.
 
-Estimated Size: Small - Medium
+Estimated Size: Small(Kevin)
 
 Acceptance Criteria:
 
