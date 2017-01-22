@@ -1,6 +1,6 @@
 **Story:** As a visually impaired user, I want to be able to take advantage of screen readers, so that I can enjoy the many poems on the site.
 
-**Estimated Size:** Small - Medium
+**Estimated Size:** Small(Kevin)
 
 **Acceptance Criteria:**
 
