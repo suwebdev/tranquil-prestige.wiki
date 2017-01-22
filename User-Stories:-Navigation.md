@@ -1,5 +1,7 @@
 Story: As a user, I want to be able to navigate to the work of a specific poet so that I am only reading the poetry that I am interested in. 
 
+Estimated Size: Medium- Halsey
+
 Acceptance Criteria: 
 * User can navigate the site through a fixed global navigation bar that stays with the user as they scroll through the site. 
 * When the user searches for a specific poet, using the search bar, the user is taken the the correct listing without error. 
@@ -8,11 +10,15 @@ Acceptance Criteria:
 
 Story: As a user, I want to be able to easily navigate to the home page. 
 
+Estimated Size- Extra Small- Halsey
+
 Acceptance Criteria:
 * The logo for the site will function as a direct link to the home page and will be present on every page so that the user will always be able to navigate home. 
 * There will also be a home page icon present in the navigation bar for any user who sees this icon as more recognizable. 
 
 Story: As a user, I want to be able to know how the site is organized simply by looking at the menu so that I can easily find what I’m looking for. 
+
+Estimated Size: Medium- Halsey
 
 Acceptance Criteria: 
 * The global menu will contain simple submenus that are organized to fit within the main category. 
@@ -20,6 +26,8 @@ Acceptance Criteria:
 * The information in the submenu will be laid out in an organized and easy to read manner. 
 
 Story: As a user, I want to be able to orient myself within the site at all times.
+
+Estimated Size: Small- Halsey
 
 Acceptance Criteria:
 * The global navigation bar will be present on all pages with no changes as the user navigates. 
