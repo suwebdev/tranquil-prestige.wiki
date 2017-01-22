@@ -1,6 +1,6 @@
 **Story:** As a deaf user, I want to be able to have access to videos posted on the site with clear subtitles or sign language, so I can understand and enjoy the content.
 
-**Estimated Size:** Small - Medium
+**Estimated Size:** Small(Kevin)
 
 **Acceptance Criteria:**
 
