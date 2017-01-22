@@ -1,7 +1,7 @@
 **Story:**
 As a user using my profile, I want to be able to save other user friend’s profiles, so that I can keep up to date with content they are interested in, saving or find.
 
-**Estimated Size:** Small-Medium
+**Estimated Size:** Small-Medium, Medium(Kevin)
 
 **Acceptance Criteria:**
 User will have a database of saved friend’s profiles and a feed with their friend’s saved content. This may overlap with navigation in some ways.
