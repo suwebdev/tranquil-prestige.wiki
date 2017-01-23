@@ -1,6 +1,6 @@
 **Story:** As a User, I want to view the website on a publicly available server, so that I can enjoy poetry and images.
 
-**Estimated Size:** Medium(Kevin), Medium-large(kyle), Large(Halsey), Medium-Large(Isa)
+**Estimated Size:** Medium(Kevin), Large(kyle), Large(Halsey), Medium-Large(Isa)
 
 **Acceptance Criteria:**
 
