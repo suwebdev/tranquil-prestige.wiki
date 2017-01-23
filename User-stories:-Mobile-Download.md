@@ -5,3 +5,5 @@ As a mobile user, I want to be able to download pictures that I like, so that I 
 **Acceptance Criteria:**
 
 All images will have download and favorite buttons when they are viewed full size.
+
+**Estimated Size:** small(Luke)
