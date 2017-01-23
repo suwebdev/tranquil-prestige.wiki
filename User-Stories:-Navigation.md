@@ -1,6 +1,6 @@
 Story: As a user, I want to be able to navigate to the work of a specific poet so that I am only reading the poetry that I am interested in. 
 
-Estimated Size: Medium- Halsey, Medium (Isa), Medium(Kyle), Large(Whitney)
+Estimated Size: Medium- Halsey, Medium (Isa), Medium(Kyle), Large(Whitney), Large (Luke)
 
 Acceptance Criteria: 
 * User can navigate the site through a fixed global navigation bar that stays with the user as they scroll through the site. 
@@ -27,7 +27,7 @@ Acceptance Criteria:
 
 Story: As a user, I want to be able to orient myself within the site at all times.
 
-Estimated Size: Small- Halsey, Medium(Kevin), small (Isa), Small(Kyle), small(whitney)
+Estimated Size: Small- Halsey, Medium(Kevin), small (Isa), Small(Kyle), small(whitney), small(Luke)
 
 Acceptance Criteria:
 * The global navigation bar will be present on all pages with no changes as the user navigates. 
