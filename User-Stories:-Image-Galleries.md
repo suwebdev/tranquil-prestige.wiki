@@ -4,7 +4,7 @@
 * As a user, I want to be able to save images in my profile/account to view again at a later time.
 * As a user, I want to be able to remove images that I have saved previously if I no longer want to view them in my profile.
 
-**Estimated Size:** Small
+**Estimated Size:** Small-Medium
 
 **Acceptance Criteria:**
 
