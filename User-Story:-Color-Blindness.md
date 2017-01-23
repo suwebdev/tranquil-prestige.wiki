@@ -1,6 +1,6 @@
 **Story:** As a user who suffers from color blindness, I want to be able to use the site without concern for color, so I can easily participate with all aspects of the site.
 
-**Estimated Size:** Small(Kevin), Small(Kyle), Small (Halsey)
+**Estimated Size:** Small(Kevin), Small(Kyle), Small (Halsey), Small (Isa)
 
 **Acceptance Criteria:**
 
