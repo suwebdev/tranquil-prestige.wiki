@@ -1,7 +1,7 @@
 **Story:** 
 * As a user, I want to be able to locate and access the image archive from the main page, so that I can search for an appropriate image.
 
-**Estimated Size:** Small (Isa)
+**Estimated Size:** Small (Isa), Small (Whitney)
 
 **Acceptance Criteria:**
 
