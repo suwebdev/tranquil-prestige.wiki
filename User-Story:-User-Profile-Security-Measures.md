@@ -1,7 +1,7 @@
 **Story:**
 As a user using my profile, I want to have security measures that keep my personal information safe, so that I can always access my profile and no one else can access it and make changes.
 
-**Estimated Size:** Small-Medium, Medium(Kevin), Large(Kyle), Large(Halsey)
+**Estimated Size:** Small-Medium, Medium(Kevin), Large(Kyle), Large(Halsey), Large(Isa)
 
 **Acceptance Criteria:**
 We will need to have the ability to encrypt our content and secure logins so that the user’s profile will not be able to be hacked and someone to access their profile. This will be a large part a feature of security of the overall website.
