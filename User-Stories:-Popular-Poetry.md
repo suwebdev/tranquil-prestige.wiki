@@ -6,4 +6,4 @@ Acceptance Criteria:
 
 • A main portion of the homepage will be dedicated to showing top poetry from the website. Links/buttons will be provided to toggle back and forth from top rated poetry and recently published poetry.
 
-Estimated Size: medium(kyle), Medium(Kevin), medium (Isa)
+Estimated Size: medium(kyle), Medium(Kevin), medium (Isa), Small (Whitney)
