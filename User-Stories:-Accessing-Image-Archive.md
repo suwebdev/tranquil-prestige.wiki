@@ -1,8 +1,8 @@
 **Story:** 
-* As a user, I want to be able to access the image archive from the main page, so that I can search for an appropriate image.
+* As a user, I want to be able to locate and access the image archive from the main page, so that I can search for an appropriate image.
 
-**Estimated Size:** Medium (Isa)
+**Estimated Size:** Small (Isa)
 
 **Acceptance Criteria:**
 
-* An associated icon should be easily accessible on the main page for the user to be able to search the image archive. 
+* An associated icon should be easily to find and accessible on the main page for the user to be able to search the image archive. 
